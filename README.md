@@ -57,9 +57,6 @@ ai-blog-writer-langgraph/
 │   └── utils/file_utils.py
 ├── data/
 ├── tests/
-├── notebooks/
-├── screenshots/
-├── .env.example
 ├── .gitignore
 ├── requirements.txt
 ├── run.py
